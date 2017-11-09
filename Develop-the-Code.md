@@ -1,4 +1,4 @@
-## Get Dirty! Test the Code!
+## Get Dirty! Test the Code! (For Developers)
 ### Set up the environment
 You will learn how how the set up and Eclipse environment to get your hands into the code and test it. (The code has been developed under the Eclipse Mars and Eclipse Neon, as the base IDEs)
 * Get the lastest Eclipse distribution, from https://www.eclipse.org/
